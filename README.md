@@ -43,7 +43,7 @@ https://github.com/boraderohan/GitHub_Action_zero_to_hero
 
 ## 📫 Let's Connect
 
-- **LinkedIn:** [Your LinkedIn Profile](https://www.linkedin.com/in/rohan-borade-5416b5234)
+- **LinkedIn:** (https://www.linkedin.com/in/rohan-borade-5416b5234)
 
 - **Email:** rohanborade17@gmail.com
 
